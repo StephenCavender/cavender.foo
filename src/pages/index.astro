@@ -10,7 +10,8 @@ const recentArticles = sortByPubDate(await getCollection("articles")).slice(
 ---
 
 <BaseLayout>
-  <section>
+  <section class="intro">
+    <img src="/images/profile.jpg" alt="Steve Cavender" />
     <p>
       Hi, my name is Steve. I'm a believer, husband, father, and developer. If
       you want, there's <a href="/about">more</a>.
@@ -72,3 +73,14 @@ const recentArticles = sortByPubDate(await getCollection("articles")).slice(
     </ul>
   </section>
 </BaseLayout>
+
+<style>
+  .intro img {
+    float: left;
+    width: 6rem;
+    height: 6rem;
+    margin: 0 1rem 0.5rem 0;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+</style>

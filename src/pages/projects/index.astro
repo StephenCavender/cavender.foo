@@ -2,9 +2,10 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
 
-// Archived projects sink to the bottom; everything else is alphabetical.
+// SimpleDex comes first, archived projects sink to the bottom, and the rest are alphabetical.
 const projects = (await getCollection("projects")).sort(
   (a, b) =>
+    Number(b.id === "simpledex") - Number(a.id === "simpledex") ||
     Number(a.data.status === "archived") -
       Number(b.data.status === "archived") ||
     a.data.name.localeCompare(b.data.name)
