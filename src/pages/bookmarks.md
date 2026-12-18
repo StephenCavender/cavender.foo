@@ -30,6 +30,8 @@ Sites and tools I actually use. I keep this updated with new discoveries and rem
 
 **[Tech Interview Handbook](https://www.techinterviewhandbook.org/)**: Comprehensive interview prep guide.
 
+**[career-ops](https://career-ops.org/)**: AI CLI tool for analyzing opportunities and then helping with cv, letters, and applications.
+
 ## Design & Images
 
 **[PhotoPea](https://www.photopea.com/)**: Free Photoshop alternative in the browser.
