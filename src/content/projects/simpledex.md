@@ -16,7 +16,7 @@ I've been rebuilding it as a turborepo and using AI to handle the coding.
 
 ## Links
 
-- Marketing: https://mkt.simpledex.dev
+- Marketing: https://mkt.simpledex.cavender.dev
 - App: https://simpledex.cavender.dev
 - App Store: https://apps.apple.com/us/app/simple-dex/id1570043348
 - GitHub: https://github.com/StephenCavender/simpledex
